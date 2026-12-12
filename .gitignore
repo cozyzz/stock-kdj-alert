@@ -1,0 +1,13 @@
+# 运行时状态（每次扫描都会变，不提交）
+signal_state.json
+
+# Python 字节码/缓存
+__pycache__/
+*.py[cod]
+
+# 日志
+*.log
+
+# 本地环境/密钥兜底（BARK_KEY 走系统环境变量，正常不会有此文件，防止误提交）
+.env
+.env.*
